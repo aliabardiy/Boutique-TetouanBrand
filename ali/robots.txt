@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /gerant.html
+Disallow: /panier.html
+Disallow: /commande.html
+Disallow: /merci.html
+
+Sitemap: https://tetouanbrand.pages.dev/sitemap.xml

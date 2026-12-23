@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Savon beldi">
+  <rect width="400" height="400" fill="#e7efe8"/>
+  <ellipse cx="200" cy="250" rx="120" ry="28" fill="#d5c3a4"/>
+  <rect x="90" y="150" width="220" height="100" rx="28" fill="#3d4a38"/>
+  <rect x="118" y="172" width="164" height="18" rx="9" fill="#b08948"/>
+  <text x="200" y="220" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#f6f0e6">BELDI</text>
+</svg>

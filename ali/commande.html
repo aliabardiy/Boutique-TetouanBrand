@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Commande TetouanBrand | Livraison au Maroc</title>
+  <meta name="description" content="Finalisez votre commande TetouanBrand : nom, téléphone, ville et adresse. Le stock est mis à jour automatiquement.">
+  <link rel="canonical" href="https://tetouanbrand.pages.dev/commande.html">
+  <meta name="robots" content="noindex,follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.svg">
+</head>
+<body data-page="checkout">
+  <div id="header"></div>
+  <main class="section">
+    <div class="wrap" style="max-width:640px">
+      <div class="eyebrow">Livraison</div>
+      <h1>Finaliser la commande</h1>
+      <form class="form-card" id="checkout-form">
+        <label for="client">Nom complet</label>
+        <input id="client" name="client" required>
+        <label for="telephone">Téléphone</label>
+        <input id="telephone" name="telephone" required>
+        <label for="email">E-mail (pour la confirmation)</label>
+        <input id="email" name="email" type="email">
+        <label for="ville">Ville</label>
+        <input id="ville" name="ville" required>
+        <label for="adresse">Adresse</label>
+        <textarea id="adresse" name="adresse" rows="3" required></textarea>
+        <p class="error" id="checkout-error" hidden></p>
+        <div class="row-actions">
+          <button class="btn btn-primary" type="submit">Confirmer la commande</button>
+          <a class="btn btn-ghost" href="panier.html">Retour panier</a>
+        </div>
+      </form>
+    </div>
+  </main>
+  <div id="footer"></div>
+  <script src="js/config.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

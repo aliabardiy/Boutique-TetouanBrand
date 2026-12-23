@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Eau de rose">
+  <rect width="400" height="400" fill="#f6e8ea"/>
+  <rect x="176" y="70" width="48" height="36" rx="8" fill="#24382c"/>
+  <path d="M150 120h100l18 190H132z" fill="#d9899a"/>
+  <rect x="158" y="190" width="84" height="70" rx="8" fill="#fffaf3"/>
+  <text x="200" y="230" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#9a4a32">ROSE</text>
+</svg>

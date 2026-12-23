@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Ghassoul en poudre">
+  <rect width="400" height="400" fill="#ece6d8"/>
+  <path d="M120 110h160l20 200H100z" fill="#c4b49a"/>
+  <path d="M120 110h160l-16-28H136z" fill="#24382c"/>
+  <text x="200" y="220" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#24382c">GHASSOUL</text>
+</svg>

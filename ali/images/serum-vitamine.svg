@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Serum vitamine C">
+  <rect width="400" height="400" fill="#eef3e4"/>
+  <rect x="186" y="62" width="28" height="50" rx="6" fill="#24382c"/>
+  <rect x="158" y="112" width="84" height="200" rx="24" fill="#f0c14b"/>
+  <rect x="172" y="168" width="56" height="78" rx="8" fill="#fffaf3"/>
+  <text x="200" y="214" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#24382c">C</text>
+</svg>

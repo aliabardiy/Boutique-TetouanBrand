@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Creme figue de Barbarie">
+  <rect width="400" height="400" fill="#f3e4dc"/>
+  <ellipse cx="200" cy="268" rx="110" ry="24" fill="#e0c2b4"/>
+  <rect x="110" y="150" width="180" height="120" rx="20" fill="#9a4a32"/>
+  <rect x="110" y="128" width="180" height="36" rx="12" fill="#24382c"/>
+  <text x="200" y="210" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#fffaf3">FIGUE</text>
+</svg>

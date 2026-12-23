@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Coffret hammam">
+  <rect width="400" height="400" fill="#e8efe9"/>
+  <rect x="78" y="128" width="244" height="160" rx="16" fill="#24382c"/>
+  <rect x="78" y="128" width="244" height="36" fill="#b08948"/>
+  <rect x="108" y="186" width="70" height="70" rx="10" fill="#c8963e"/>
+  <rect x="190" y="186" width="70" height="70" rx="10" fill="#9a4a32"/>
+  <text x="200" y="118" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#24382c">HAMMAM</text>
+</svg>

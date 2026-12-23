@@ -1,0 +1,15 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /produits/{id} {
+      allow read: if true;
+      allow create, delete: if request.auth != null;
+      allow update: if request.auth != null
+        || request.resource.data.diff(resource.data).affectedKeys().hasOnly(["stock"]);
+    }
+    match /commandes/{id} {
+      allow create: if true;
+      allow read, update: if request.auth != null;
+    }
+  }
+}
