@@ -5,4 +5,4 @@ Disallow: /panier.html
 Disallow: /commande.html
 Disallow: /merci.html
 
-Sitemap: https://tetouanbrand.pages.dev/sitemap.xml
+Sitemap: https://boutique-tetouanbrand.adam25-ababardiy.workers.dev/sitemap.xml

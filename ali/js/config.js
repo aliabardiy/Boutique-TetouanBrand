@@ -4,7 +4,7 @@
  */
 window.TB_CONFIG = {
   brand: "TetouanBrand",
-  siteUrl: "https://tetouanbrand.pages.dev",
+  siteUrl: "https://boutique-tetouanbrand.adam25-ababardiy.workers.dev",
   currency: "MAD",
   lowStockThreshold: 5,
   demoManagerPassword: "tetouan2026",
